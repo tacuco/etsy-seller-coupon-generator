@@ -1,0 +1,6 @@
+*.zip
+*.7z
+old/
+curl.txt
+etsy_api_config.json
+etsy_cupons.py

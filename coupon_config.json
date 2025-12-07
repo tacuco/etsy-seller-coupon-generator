@@ -1,0 +1,20 @@
+{
+  "discounts": [
+    20,
+    25,
+    30,
+    30,
+    35,
+    40,
+    45,
+    45,
+    45,
+    50,
+    55,
+    60,
+    65
+  ],
+  "days_of_coupons": 10,
+  "coupon_duration_hours_min": 2,
+  "coupon_duration_hours_max": 7
+}
